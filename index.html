@@ -31,10 +31,10 @@
     .brand { position: absolute; bottom: 6.5%; left: 7.1%; z-index: 4; display: flex; align-items: center; gap: .5em; color: var(--ink); font: 800 clamp(11px, 1.05vw, 18px)/1 Plus Jakarta Sans, sans-serif; letter-spacing: -.04em; }
     .brand svg { width: 5.23em; height: 2.01em; }
     .brand-mark { fill: var(--blue); }
-    .kicker { position: absolute; top: 7%; left: 7.1%; color: var(--muted); font: 700 clamp(10px, .85vw, 15px)/1 Plus Jakarta Sans, sans-serif; letter-spacing: .04em; }
+    .kicker { position: absolute; top: 7%; left: 7.1%; color: var(--ink); font: 800 clamp(14px, 1.2vw, 21px)/1 Plus Jakarta Sans, sans-serif; letter-spacing: -.02em; }
     .content { position: relative; z-index: 1; grid-column: 2; }
-    h1 { max-width: 10ch; margin: 0 0 5%; font: 800 clamp(28px, 3.1vw, 52px)/1.02 Plus Jakarta Sans, sans-serif; letter-spacing: -.01em; }
-    .wide h1 { max-width: 14ch; }
+    h1 { max-width: 17ch; margin: 0 0 5%; font: 800 clamp(28px, 3.1vw, 52px)/1.02 Plus Jakarta Sans, sans-serif; letter-spacing: -.005em; }
+    .wide h1 { max-width: 18ch; }
     .sub { max-width: 38em; margin: 0; color: var(--muted); font-size: clamp(14px, 1.55vw, 28px); line-height: 1.35; }
     ul { padding: 0; margin: 0; list-style: none; max-width: 35em; }
     li { border-top: 1px solid var(--line); padding: 2.2% 0 2.2% 1.4em; position: relative; font-size: clamp(14px, 1.5vw, 27px); line-height: 1.22; }
@@ -89,12 +89,12 @@ GROUP BY project;</pre></div>
       </article>
       <article class="slide wide" data-slide="6">
         <span class="kicker">DataOnchain</span>
-        <div class="visual"><svg viewBox="0 0 320 260" role="img" aria-label="Six families of blockchain tables"><g fill="var(--white)" stroke="var(--ink)" stroke-width="2"><rect x="12" y="25" width="90" height="55"/><rect x="115" y="25" width="90" height="55"/><rect x="218" y="25" width="90" height="55"/><rect x="12" y="100" width="90" height="55"/><rect x="115" y="100" width="90" height="55"/><rect x="218" y="100" width="90" height="55"/></g><g class="small" text-anchor="middle"><text x="57" y="58">TRANSACTIONS</text><text x="160" y="58">BLOCKS</text><text x="263" y="58">TRACES</text><text x="57" y="133">LOGS</text><text x="160" y="133">TOKENS</text><text x="263" y="133">DEFI</text></g><path d="M57 180v42M263 180v42" stroke="var(--blue)" stroke-width="4"/><text x="57" y="240" text-anchor="middle" class="small">DECIMALS</text><text x="263" y="240" text-anchor="middle" class="small">INTERNAL ETH</text></svg></div>
-        <div class="content"><h1>Learn the shape of your data.</h1><ul><li>Six table families: transactions, blocks, traces, logs, tokens, and DeFi.</li><li>Trap one: token amounts are raw integers. Check decimals.</li><li>Trap two: internal ETH movement lives in traces.</li></ul></div>
+        <div class="visual"><svg viewBox="0 0 320 260" role="img" aria-label="A grid of blockchain data tables"><g fill="var(--white)" stroke="var(--ink)" stroke-width="2"><rect x="12" y="25" width="90" height="55"/><rect x="115" y="25" width="90" height="55"/><rect x="218" y="25" width="90" height="55"/><rect x="12" y="100" width="90" height="55"/><rect x="115" y="100" width="90" height="55"/><rect x="218" y="100" width="90" height="55"/></g><g class="small" text-anchor="middle"><text x="57" y="58">TRANSACTIONS</text><text x="160" y="58">BLOCKS</text><text x="263" y="58">LOGS</text><text x="57" y="133">TRACES</text><text x="160" y="133">TOKEN TRANSFERS</text><text x="263" y="133">DEX TRADES</text></g></svg></div>
+        <div class="content"><h1>The data you will query.</h1><ul><li>Raw tables record everything: transactions, blocks, logs, traces.</li><li>Contracts emit events; they land in logs and get decoded into readable tables.</li><li>Curated tables like token transfers and DEX trades make analysis faster.</li></ul></div>
       </article>
       <article class="slide wide" data-slide="7">
         <span class="kicker">DataOnchain</span>
-        <div class="visual"><svg viewBox="0 0 320 260" role="img" aria-label="A learning path from foundations to protocol practice"><path d="M38 130h244" stroke="var(--line)" stroke-width="4"/><g fill="var(--blue)" stroke="var(--paper)" stroke-width="4"><circle cx="52" cy="130" r="25"/><circle cx="126" cy="130" r="25"/><circle cx="200" cy="130" r="25"/><circle cx="274" cy="130" r="25"/></g><path d="M77 130h24M151 130h24M225 130h24" stroke="var(--blue)" stroke-width="5"/><g fill="white" font-family="Arial" font-size="11" font-weight="700" text-anchor="middle"><text x="52" y="134">FOUND</text><text x="126" y="134">DATA</text><text x="200" y="134">DEFI</text><text x="274" y="134">PRACTICE</text></g></svg></div>
+        <div class="visual"><svg viewBox="0 0 320 260" role="img" aria-label="A learning path from foundations to protocol packs"><path d="M38 112h244" stroke="var(--line)" stroke-width="4"/><g fill="var(--blue)" stroke="var(--paper)" stroke-width="4"><circle cx="52" cy="112" r="10"/><circle cx="126" cy="112" r="10"/><circle cx="200" cy="112" r="10"/><circle cx="274" cy="112" r="10"/></g><path d="M62 112h54M136 112h54M210 112h54" stroke="var(--blue)" stroke-width="5"/><g fill="var(--ink)" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle"><text x="52" y="150">Foundations</text><text x="126" y="150">Core tables</text><text x="200" y="150">DeFi</text><text x="274" y="150">Protocol Packs</text></g></svg></div>
         <div class="content"><h1>Build your path to real analysis.</h1><ul><li>Learning path includes: Blockchain Foundations, transactions, tokens, and DeFi protocols.</li><li>Protocol Packs: practice on the leading protocols' contracts and data - Aave, Uniswap, and more.</li></ul></div>
       </article>
       <article class="slide" data-slide="8">
